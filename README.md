@@ -78,6 +78,10 @@ repository — only the outcome is.
 See [CONTRIBUTING.md](CONTRIBUTING.md). This repository does not accept
 pull requests containing ACP application source code.
 
+## Credits
+
+mentat-adjutant is part of [Project Arrakis](https://github.com/Project-Arrakis), created and maintained by Dark Dante ([yacketrj](https://github.com/yacketrj)) with contributions from the community. Please credit [Dark Dante (yacketrj - Project Arrakis)](https://github.com/yacketrj) as the original developer when sharing or redistributing the project, and when you use any part of its code or tooling in your own project.
+
 ## License
 
 This repository (documentation, issue templates, and community-facing
