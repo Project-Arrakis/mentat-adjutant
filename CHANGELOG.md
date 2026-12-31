@@ -7,6 +7,10 @@ Arrakis Control Panel application itself, which is versioned separately.
 
 ## Unreleased
 
+### Changed
+
+- Claude reviews each pull request (advisory). For contributors; nothing changes for users.
+
 ### Added
 - **ACP Issue Bridge** — the public-repository side of a fail-closed
   synchronization system with the ACP engineering repository. Public
